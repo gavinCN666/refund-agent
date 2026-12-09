@@ -1,0 +1,8 @@
+data/
+.tmp/
+__pycache__/
+*.pyc
+docs/frames/
+evals/results/*.json
+!evals/results/.gitkeep
+.env
