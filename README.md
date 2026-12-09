@@ -342,4 +342,4 @@ refund-agent/
 
 ## 许可证
 
-[MIT](LICENSE) —— 欢迎 fork、改造、拿去面试演示或二次开发。
+[MIT](LICENSE) —— 欢迎 fork、改造或二次开发。
