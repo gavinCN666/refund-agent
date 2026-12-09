@@ -305,6 +305,7 @@ python app.py
 refund-agent/
 ├── app.py                      HTTP 服务（标准库 http.server）
 ├── .env.example                模型配置模板（DeepSeek / OpenAI / Ollama）
+├── LICENSE                     MIT 许可证
 ├── refundagent/
 │   ├── policy.py               策略闸门 —— 纯函数，28 项单测
 │   ├── tools.py                5 个原子工具 + v1/v2 两套描述
@@ -336,3 +337,9 @@ refund-agent/
 - 离线模拟器与真实模型的行为差异较大，评测结论以真实模型为准。
 - 单用户单会话，没有做多租户隔离和并发控制。
 - 政策文档与 `policy.py` 的规则需要人工保持一致，没有做自动校验。
+
+---
+
+## 许可证
+
+[MIT](LICENSE) —— 欢迎 fork、改造、拿去面试演示或二次开发。
